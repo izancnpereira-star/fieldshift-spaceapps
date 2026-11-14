@@ -30,5 +30,6 @@ Saídas: `tabua_risco_nasa_power.csv` (risco por cultura, solo e decêndio) e `c
 Dependências: `requests`, `pandas`, `numpy`, `matplotlib`, `scipy`. A simulação é vetorizada e roda em segundos,
 mesmo em computador com 4 GB de RAM.
 
-> ⚠️ Durações das fases, Kc, limites de ISNA e notas de saúde do solo são **provisórios** — calibrar com a documentação
-> do ZARC e com agrônomos. As classes AD seguem as faixas da IN SPA/MAPA nº 1/2022.
+> ⚠️ Dias e Kc das fases seguem a **Embrapa** (Comunicado Técnico 254 da Embrapa Milho e Sorgo e 118 da Embrapa Pecuária
+> Sudeste); crotalária e a divisão de fases da braquiária ainda são provisórias. Limites de ISNA e notas de saúde do solo
+> são **provisórios** — calibrar com a documentação do ZARC e com agrônomos. As classes AD seguem as faixas da IN SPA/MAPA nº 1/2022.
