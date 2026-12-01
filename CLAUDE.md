@@ -7,7 +7,7 @@
 ## Quem é o usuário
 
 - **Izan** — Uberlândia-MG. Estudante de Ciência de Dados e Estatística na **UFU**.
-- Trabalha com **engenharia de dados no crédito agro** (pipelines regulatórios de registro de recebíveis).
+- Trabalha com **engenharia,ciencia e análise de dados no crédito agro** (pipelines regulatórios de registro de recebíveis).
 - Interesses: risco climático agrícola, risco de crédito, ML (XGBoost, validação cruzada),
   imputação de dados (KNN × MICE), otimização em grafos, estatística aplicada (CEQ, regressão, ANOVA).
 - Participou do **NASA Space Apps** (2025: `Nasa1.ipynb`; 2026: este projeto).
